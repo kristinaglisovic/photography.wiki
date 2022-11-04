@@ -1,0 +1,1 @@
+# This is the first website I've built in my life, and it's static. There you may learn more about my interests and my professional life as a photographer. Also, If you know Serbian, you can download for free my little book about Photoshop.
